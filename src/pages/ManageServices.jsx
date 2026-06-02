@@ -2,9 +2,9 @@ import React, { useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import AdminLayout from "../common/AdminLayout";
 import DataTable from "../common/DataTable";
-import { getAdminServices, getAdminCategories, addService, updateService, deleteService } from "../services/api";
+import { getAdminServices, getAdminCategories, addService, updateService, deleteService, BASE } from "../services/api";
 
-const BACKEND = "http://localhost:8000";
+const BACKEND = BASE;
 const emptyForm = { name: "", description: "", price: "", category_id: "", status: "Active" };
 
 export default function ManageServices({ setIsAuthenticated, adminName }) {

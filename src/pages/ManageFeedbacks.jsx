@@ -2,9 +2,9 @@ import React, { useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import AdminLayout from "../common/AdminLayout";
 import DataTable from "../common/DataTable";
-import { getFeedbacks } from "../services/api";
+import { BASE, getFeedbacks } from "../services/api";
 
-const BACKEND = "http://localhost:8000";
+const BACKEND = BASE;
 
 export default function ManageFeedbacks({ setIsAuthenticated, adminName }) {
   const [feedbacks, setFeedbacks] = useState([]);

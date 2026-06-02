@@ -2,9 +2,9 @@ import React, { useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import AdminLayout from "../common/AdminLayout";
 import DataTable from "../common/DataTable";
-import { getBookings, updateBooking } from "../services/api";
+import { BASE, getBookings, updateBooking } from "../services/api";
 
-const BACKEND = "http://localhost:8000";
+const BACKEND = BASE;
 
 export default function ManageBookings({ setIsAuthenticated, adminName }) {
   const [bookings, setBookings] = useState([]);

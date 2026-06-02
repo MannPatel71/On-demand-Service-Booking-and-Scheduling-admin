@@ -2,9 +2,9 @@ import React, { useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import AdminLayout from "../common/AdminLayout";
 import DataTable from "../common/DataTable";
-import { getAdminCategories, addCategory, updateCategory, deleteCategory } from "../services/api";
+import { getAdminCategories, addCategory, updateCategory, deleteCategory, BASE } from "../services/api";
 
-const BACKEND = "http://localhost:8000";
+const BACKEND = BASE;
 const emptyForm = { name: "", description: "", status: "Active" };
 
 export default function ManageCategories({ setIsAuthenticated, adminName }) {
